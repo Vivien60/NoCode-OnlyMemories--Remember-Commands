@@ -2,6 +2,7 @@
 To remember some comands, scripts. 
 
 ---------
+```
 $  tree --du -h
 [ 17M]  .
 ├── [236K]  73EP49J-calm-wallpaper.jpg
@@ -24,6 +25,6 @@ $  tree --du -h
 ├── [228K]  wp14822162-calm-wallpapers.webp
 ├── [1.6M]  wp4222975-coast-wallpapers.jpg
 └── [184K]  YuUSaax-calm-wallpaper.jpg
-
+```
   17M used in 1 directory, 20 files
 --------
